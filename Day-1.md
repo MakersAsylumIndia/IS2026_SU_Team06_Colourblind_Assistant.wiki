@@ -1,6 +1,4 @@
 ## DAY 1
 
-This is your daily notepad / diary.  
-Make notes, add information, what did you learn today, what worked, what failed.  
-Add photos and videos.  
+As a team, we learned soldering, woodworking and basic knowledge required before doing any teamwork. We had some icebreakers, updated our GitHub pages, and continued documentation and planning.
 ___
