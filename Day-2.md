@@ -1,6 +1,3 @@
 ## DAY 2
 
-This is your daily notepad / diary.  
-Make notes, add information, what did you learn today, what worked, what failed.  
-Add photos and videos.  
-___
+We learned how to prototype, use power tools, and make a CAD project printable on a 3D printer and a laser cutter.
