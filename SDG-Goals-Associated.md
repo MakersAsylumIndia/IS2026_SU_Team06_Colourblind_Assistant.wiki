@@ -1,7 +1,4 @@
 ## 🌍 SDG Goal (If Applicable)
 
-> _Mention the relevant UN Sustainable Development Goal your project contributes to (e.g., SDG 6 - Clean Water)._  
-> _Example: “This project aligns with SDG 11: Sustainable Cities and Communities.”_  
-> _Visit this [UNDP link for the list of SDG's](https://www.undp.org/sustainable-development-goals)_  
-
+Our project aligns with the UNSDG goal 10, reduced inequalities as we are trying to help people with colour blindness and making sure everyone can understand each and every colour and let them feel independent. We want colour blind people to be able to see the beauty of the world that non-colour blind people can see.
 ---
