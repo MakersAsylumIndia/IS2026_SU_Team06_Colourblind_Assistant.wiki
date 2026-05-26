@@ -1,19 +1,16 @@
 ## Project Title
-Write the name of your project here.
-Example: “Smart Composting System”
+ColourBlind Glove
 ___
 
 ## Problem Statement
-Briefly describe the problem you're solving and why it matters.
-Example: “Urban homes lack consistent plant care when owners are away. This system automates watering based on soil moisture levels.”
-___
+Helps colourblind individuals differentiate between colours by using an RGB sensor, which displays the closest shade on an OLED monitor.
 
 ## Solution
-Summarize how your project solves the problem using technology/design.
+Uses a laser to help guide the user and an RGB sensor to find the colour and its closest shade.
 ___
 
 ## Additional Information
-Is there any additional information you would like to share about this project - inspiration, future goals etc
+We plan to make this more accessible and convenient in the future and find the most comfortable setup.
 ___
 
 ## TLDR
