@@ -1,6 +1,5 @@
 ## DAY 3
 
-This is your daily notepad / diary.  
-Make notes, add information, what did you learn today, what worked, what failed.  
-Add photos and videos.  
-___
+Today we started of the day here with a inspirational video about the creator of the arduino chip. We then started working on our project the code and electronics is still work in progress we need our code to work functionally today and the FreeCAD part is almost done as well.
+<img width="1280" height="960" alt="WhatsApp Image 2026-05-27 at 11 59 52" src="https://github.com/user-attachments/assets/95b7a4c1-f505-4b96-9bbe-0f2210bfaf44" />
+<img width="1280" height="960" alt="WhatsApp Image 2026-05-27 at 11 59 51" src="https://github.com/user-attachments/assets/65b8b033-c8aa-4b98-9ad6-856ecbc8697a" />
