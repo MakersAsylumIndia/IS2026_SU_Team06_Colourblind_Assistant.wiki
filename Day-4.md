@@ -1,6 +1,2 @@
 ## DAY 4
-
-This is your daily notepad / diary.  
-Make notes, add information, what did you learn today, what worked, what failed.  
-Add photos and videos.  
-___
+Today we started with the regular daily talk and we saw an inspirational video about a person who had a disease which was making her weak so she and her dad made a robotic arm. Then we started working on our project and our code works properly. 
