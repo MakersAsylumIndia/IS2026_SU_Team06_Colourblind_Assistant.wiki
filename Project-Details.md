@@ -3,7 +3,8 @@ ColourBlind Glove
 ___
 
 ## Problem Statement
-Our project helps colourblind individuals differentiate between colours by using an RGB sensor, which displays the closest shade on an OLED monitor. As the world doesn't support colour blindness.Most of them can't see the same colours we can, this is extremely unfair as they don't even get any support from the public. Our aim is to create a glove that can help colour blind people recognize colours.
+
+ Colourblind individuals often face difficulties in identifying and differentiating colours in their daily lives. Since most environments are designed without considering their challenges, simple tasks involving colours can become confusing.  The world does not support the colourblind, not understanding the hardships they face. There is a need for an easy and accessible solution that helps colourblind people recognize colours accurately and independently. We took their problem into on our hands. Our project helps colourblind individuals differentiate between colours by using an RGB sensor, which displays the VIBGYOR shades on an OLED display.
 
 ## Solution
 Uses a laser to help guide the user and an RGB sensor to find the colour and its closest shade. The sensor will find the color by using the pointer finger. It would also let colourblind people see beauty like never before. Hopefully, they will be able to see nature and art the same way we can. This would also let them function in society without causing problems for other people.
