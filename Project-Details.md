@@ -1,5 +1,5 @@
 ## Project Title
-ColourBlind Glove
+ColourBlind Assistance Glove
 ___
 
 ## Problem Statement
