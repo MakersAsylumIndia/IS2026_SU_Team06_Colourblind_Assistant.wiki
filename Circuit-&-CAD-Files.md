@@ -18,5 +18,7 @@ https://app.cirkitdesigner.com/project/3d93526f-6fe3-4143-bd04-df973b34a5a8
 
 > _Include links to your 3D designs or mechanical models_  
 > _Add the source CAD files - Fusion360, FreeCAD etc._  
+[box_v11.zip](https://github.com/user-attachments/files/28374545/box_v11.zip)
+
 > _Example: `/CAD/cad-model_01.stl`_  
 ---
