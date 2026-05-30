@@ -5,3 +5,6 @@ Today, we started off the day here with an inspirational video about the creator
 <img width="1280" height="960" alt="WhatsApp Image 2026-05-27 at 11 59 51" src="https://github.com/user-attachments/assets/65b8b033-c8aa-4b98-9ad6-856ecbc8697a" />
 <img width="1200" height="1600" alt="WhatsApp Image 2026-05-27 at 4 18 58 PM (1)" src="https://github.com/user-attachments/assets/3bc31988-77ed-4175-bb9c-d653521420f9" />
 <img width="1600" height="1200" alt="WhatsApp Image 2026-05-27 at 4 18 57 PM" src="https://github.com/user-attachments/assets/18fc50d3-5035-461a-bcfb-1c61833e2285" />
+
+https://github.com/user-attachments/assets/076fdd4c-7a48-4027-b612-a49b93efe9d1
+
