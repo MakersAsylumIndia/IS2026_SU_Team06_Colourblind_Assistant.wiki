@@ -1,6 +1,3 @@
 ## DAY 6
 
-This is your daily notepad / diary.  
-Make notes, add information, what did you learn today, what worked, what failed.  
-Add photos and videos.  
-___
+Today we worked on our presentation that we need for tomorrow when we will be presenting our project. Today we had to re solder our project because it broke a bit ad then we worked on connecting our electronics to the glove.
