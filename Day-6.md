@@ -10,3 +10,5 @@ O'Led Display GND to GND 2
 5v Lithium Ion battery connected via USB cable
 All links are in BOM.
 We were able to us double sided tape to connect a velcro to the bottom of our 3D printed box. We made a design that will be put in the prototype files in the wiki. Our product has been working fine, we are making a more accurate code. We will upload that as well. Photos and videos down below.
+<img width="899" height="1599" alt="WhatsApp Image 2026-05-30 at 3 48 00 PM" src="https://github.com/user-attachments/assets/27d6239e-2674-41fe-a63d-572647a6ec82" />
+<img width="899" height="1599" alt="WhatsApp Image 2026-05-30 at 3 47 46 PM" src="https://github.com/user-attachments/assets/01e3ed9d-0a15-45fe-af1e-5b2b4f0d4559" />
