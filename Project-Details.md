@@ -16,9 +16,13 @@ The system then compares the detected colour with a predefined colour database a
 The device can assist users in tasks such as choosing clothing, identifying coloured objects, interpreting colour-based information, recognising traffic signals, and appreciating artwork and nature. By providing immediate colour information, the glove reduces dependence on others and increases confidence when interacting with the environment.
 
 ## Additional Information
-We plan to make this more accessible and convenient in the future and find the most comfortable setup. As of now, we plan to make a glove with wires extending out of it to a box in the user's pocket or on their shoulder.
+We plan to make this device more accessible, comfortable, and convenient in future versions. The current prototype consists of a glove connected by wires to a small control box that contains the microcontroller(ESP-32), OLED display screen and electronics. The box is attached to the glove on top of the palm. While this design allows us to test and improve the system, our long-term goal is to reduce the size of the hardware and create a more compact and wearable solution.
+
+Future improvements may include a wireless design, rechargeable battery system, voice feedback, vibration alerts, and a mobile application for additional accessibility features. We also plan to expand the colour database so that the device can recognize a wider range of shades and provide more accurate colour descriptions. during extended periods of use.
 ___
 
 ## TLDR
-The colourblind assistant allows colour blind people to see colours by sticking out their pointer finger at the object, the colour sensor detects it and then tells the user the closest shade. The user must ensure that they do not keep the sensor too close or too far from the object, and that they charge the battery when not in use. The system can be switched on and off by plugging and unplugging the charger when required.
+The ColourBlind Assistance Glove is a wearable device that helps colourblind individuals identify colours independently. The user points their index finger at an object, and the RGB colour sensor detects the object's colour. The system then processes the data and compares it to a database of colours to determine the closest matching shade. The identified colour is displayed on an OLED screen, allowing the user to quickly understand what colour they are looking at.
+
+To ensure accurate readings, the sensor must be held at an appropriate distance from the object and pointed directly at the target. The device is powered by a rechargeable battery and can be switched on or off by plugging it when needed. By providing real-time colour recognition, the glove helps colourblind users perform everyday tasks more confidently, reduces reliance on others, and enables them to experience colours in a more meaningful way.
 ___
