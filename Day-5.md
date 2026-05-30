@@ -1,6 +1,4 @@
 ## DAY 5
 
-This is your daily notepad / diary.  
-Make notes, add information, what did you learn today, what worked, what failed.  
-Add photos and videos.  
+We finished the first version of our project and 3D printed out the box and laser cut out the lid. We assembled and tested the product and fixed issues in the code. We learned about how to tell stories, and how beneficial it can be to have communities come together to work on 1 goal.
 ___
